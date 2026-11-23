@@ -33,7 +33,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 'lts/*'
+          # Next.js 12's bundled jsonwebtoken reads SlowBuffer, which Node 26 removed.
+          node-version: '22'
           cache: 'npm'
       - name: Setup Pages
         uses: actions/configure-pages@v4
