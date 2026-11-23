@@ -10,11 +10,11 @@ export default function Projects() {
   return (
     <>
       <PageSEO
-        title={`Apps - ${siteMetadata.author}`}
+        title={`Projects - ${siteMetadata.author}`}
         description={siteMetadata.description}
       />
       <div className='fade-in divide-y-2 divide-gray-100 dark:divide-gray-800'>
-        <Header title='Apps' />
+        <Header title='Projects' />
         <div className='container py-12'>
           <div className='-m-4 flex flex-wrap'>
             {activeProjects.map(

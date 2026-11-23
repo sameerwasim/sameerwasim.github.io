@@ -5,10 +5,7 @@ import React, { memo } from 'react';
 import { IconBaseProps } from 'react-icons';
 import { FaLinkedinIn as LinkedinIcon } from 'react-icons/fa';
 import { IoLogoGithub as GithubIcon } from 'react-icons/io';
-import {
-  SiBuymeacoffee as BuymeacoffeeIcon,
-  SiGmail as MailIcon,
-} from 'react-icons/si';
+import { SiGmail as MailIcon } from 'react-icons/si';
 import { Maybe, Tuple } from 'types';
 
 interface SocialIconsProps {
@@ -29,7 +26,10 @@ function resolveIcon(entry: Tuple<string>): React.ReactNode {
   const [type, url] = entry;
 
   const props: IconBaseProps = {
-    className: 'icon cursor-pointer text-2xl mr-6',
+    className: clsx(
+      'icon cursor-pointer text-2xl mr-6',
+      type === ContactType.github && 'dark:invert',
+    ),
     color: Colors[type],
   };
 
@@ -48,9 +48,6 @@ function resolveIcon(entry: Tuple<string>): React.ReactNode {
       icon = <MailIcon {...props} />;
       break;
 
-    case ContactType.buymeacoffee:
-      icon = <BuymeacoffeeIcon {...props} />;
-      break;
     default:
       break;
   }

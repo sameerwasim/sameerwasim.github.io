@@ -41,16 +41,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'Gratuity Guru: Tip & Split',
-    slug: 'gratuity-guru',
-    website:
-      'https://play.google.com/store/apps/details?id=com.sameerwasim.gratuityguru',
+    title: 'SheetJP',
+    slug: 'sheetjp',
+    website: 'https://sheetjp.com',
     shortDescription:
-      'Fast, ad-free tip and split bill calculator. Works 100% offline with custom tip presets, share results, and dark mode.',
-    stack: [Stack.reactnative, Stack.javascript],
+      'Verify a Japanese auction sheet by chassis number. $10 when a strong match exists, nothing charged on an instant miss. See the original grade, mileage, and damage map before you buy.',
+    stack: [Stack.nextjs, Stack.react],
     deployment: {
-      android:
-        'https://play.google.com/store/apps/details?id=com.sameerwasim.gratuityguru',
+      web: 'https://sheetjp.com',
     },
     status: ActivityStatus.active,
   },

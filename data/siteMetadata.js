@@ -13,9 +13,6 @@ const siteMetadata = {
   socialBanner: '',
   email: 'sameerwaseem01@gmail.com',
   github: 'https://github.com/sameerwasim',
-  twitter: 'https://twitter.com/',
-  facebook: 'https://facebook.com',
-  youtube: 'https://youtube.com',
   linkedin: 'https://www.linkedin.com/in/sameerwasim',
   locale: 'en-US',
   analytics: {

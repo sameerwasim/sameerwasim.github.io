@@ -4,7 +4,6 @@ export enum ContactType {
   // twitter = 'twitter',
   // youtube = 'youtube',
   email = 'email',
-  buymeacoffee = 'buymeacoffee',
 }
 
 export interface Contact {
@@ -19,6 +18,5 @@ export const contact: Contact = {
     github: 'https://github.com/sameerwasim',
     linkedin: 'https://linkedin.com/in/sameerwasim',
     email: 'mailto:sameerwaseem01@gmail.com',
-    buymeacoffee: 'https://www.buymeacoffee.com/sameerwasim',
   },
 };

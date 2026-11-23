@@ -6,7 +6,6 @@ occupation: Senior Software Engineer
 company: moonbird AI
 resume: /static/Sameer_Waseem_CV.pdf
 email: sameerwaseem01@gmail.com
-twitter: https://twitter.com/
 linkedin: https://www.linkedin.com/in/sameerwasim
 github: https://github.com/sameerwasim
 ---
@@ -21,17 +20,23 @@ I tend to end up owning things: architecture decisions, delivery, and the work t
 
 **moonbird AI** — Principal Software Engineer · Remote (US) · _Jan 2026 – Present_
 
+Hands-on across multiple projects — shipping full modules end-to-end, running production deployments, executing data migrations, and taking POCs from prototype to production. Debug production failures and stabilize releases when a rollout or migration hits an edge case. Partner with the team on security and engineering quality: reviews, standards, and what actually ships.
+
 **[eesel AI](https://eesel.ai)** — Software Engineer · Remote (Australia) · _Apr 2025 – Dec 2025_
 
-Hands-on across multiple projects — shipping full modules end-to-end, running production deployments, executing data migrations, and taking POCs from prototype to production. Built a **Shopify App Store** chatbot for merchants, the entire **Front.com** integration from scratch, and helped migrate the **Zendesk Messenger** integration to eesel's own agent system.
+Built a **Shopify App Store** chatbot for merchants, the entire **Front.com** integration from scratch, and helped migrate the **Zendesk Messenger** integration to eesel's own agent system. Also worked across the wider platform — other frontend integrations and the product UI.
 
 **[Mir Tech](https://www.mirtech.io/)** — Product Engineer · Remote (Kuala Lumpur) · _Feb 2024 – May 2025_
 
-Sole product engineer on [**SalesEnvoy**](https://salesenvoy.io) — owned the product from MVP to launch. After shipping, contributed to **Jensi** and **T-One**. Led client-facing projects from brief to delivery, bringing in **$22K+** in agency revenue. Built a **Next.js SaaS** platform with real-time **Supabase** auth and a **Flask** newsletter system, plus **MERN** web apps and **React Native** mobile apps handling **400+ transactions/month**. Managed deployments on **DigitalOcean** with **99.8%** availability.
+Sole product engineer on [**SalesEnvoy**](https://salesenvoy.io) — owned the product from MVP to launch. After shipping, contributed to **Jensi** and **T-One**.
 
 **[RipeSeed](https://ripeseed.io)** — Software Engineer · Lahore · _Jan 2023 – Feb 2024_
 
+Led client-facing projects from brief to delivery, bringing in **$22K+** in agency revenue. Built a **Next.js SaaS** platform with real-time **Supabase** auth and a **Flask** newsletter system that ran 10 campaigns a month and lifted engagement **20%**.
+
 **AZI Solutions** — Associate Software Engineer · Lahore · _Mar 2020 – Dec 2022_
+
+Built and maintained **MERN** web apps and **React Native** mobile apps handling **400+ transactions/month** via Stripe, PayPal, and JazzCash. Managed deployments on **DigitalOcean** and kept availability at **99.8%**.
 
 ### Education
 
@@ -44,8 +49,8 @@ Sole product engineer on [**SalesEnvoy**](https://salesenvoy.io) — owned the p
 - **Engineering leadership** — system design, API architecture, technical ownership, code review, Agile delivery
 - **Cloud & DevOps** — AWS, Docker, GitHub Actions, DigitalOcean
 
-### Apps
+### Projects
 
-I also build and ship my own mobile apps — including [**Gratuity Guru**](https://play.google.com/store/apps/details?id=com.sameerwasim.gratuityguru), an offline tip & split calculator on Google Play.
+The live personal project I ship is [**SheetJP**](https://sheetjp.com) — look up an original Japanese auction sheet by chassis number and see the real grade, mileage, and damage map before you buy.
 
 I'm open to new opportunities and collaborations. Let's connect!

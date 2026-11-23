@@ -24,13 +24,15 @@ export default function AuthorLayout({ children, frontMatter }: Props) {
         <Header title='About' />
         <div className='items-start space-y-2 xl:grid xl:grid-cols-3 xl:gap-x-8 xl:space-y-0'>
           <div className='flex flex-col items-center space-x-2 pt-8'>
-            <Image
-              src={avatar}
-              alt='avatar'
-              width='192px'
-              height='280px'
-              className='h-auto w-48 rounded-full'
-            />
+            <div className='relative h-48 w-48 overflow-hidden rounded-full'>
+              <Image
+                src={avatar}
+                alt={name}
+                layout='fill'
+                objectFit='cover'
+                objectPosition='center 18%'
+              />
+            </div>
             <h3 className='pt-4 pb-2 text-2xl font-bold leading-8 tracking-tight'>
               {name}
             </h3>
