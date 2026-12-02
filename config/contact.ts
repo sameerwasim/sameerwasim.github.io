@@ -4,6 +4,7 @@ export enum ContactType {
   // twitter = 'twitter',
   // youtube = 'youtube',
   email = 'email',
+  synvero = 'synvero',
 }
 
 export interface Contact {
@@ -18,5 +19,6 @@ export const contact: Contact = {
     github: 'https://github.com/sameerwasim',
     linkedin: 'https://linkedin.com/in/sameerwasim',
     email: 'mailto:sameerwaseem01@gmail.com',
+    synvero: 'https://synvero.ca',
   },
 };

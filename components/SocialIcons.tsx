@@ -48,6 +48,25 @@ function resolveIcon(entry: Tuple<string>): React.ReactNode {
       icon = <MailIcon {...props} />;
       break;
 
+    case ContactType.synvero:
+      icon = (
+        <svg
+          viewBox='0 0 32 32'
+          aria-hidden='true'
+          className={clsx(props.className, 'h-6 w-6')}
+        >
+          <rect width='32' height='32' rx='7' fill='#1e4636' />
+          <path
+            d='M10 13.2c.2-2.3 2.2-3.8 6-3.8 3.4 0 5.7 1.2 5.7 3.1 0 4.3-11.4 2.4-11.4 7.2 0 2 2.2 3.5 5.8 3.5 3.7 0 6-1.4 6.1-3.5'
+            fill='none'
+            stroke='#f7f4ee'
+            strokeWidth='2.15'
+            strokeLinecap='round'
+          />
+        </svg>
+      );
+      break;
+
     default:
       break;
   }

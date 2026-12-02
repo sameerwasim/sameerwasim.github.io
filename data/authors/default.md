@@ -49,8 +49,4 @@ Built and maintained **MERN** web apps and **React Native** mobile apps handling
 - **Engineering leadership** — system design, API architecture, technical ownership, code review, Agile delivery
 - **Cloud & DevOps** — AWS, Docker, GitHub Actions, DigitalOcean
 
-### Projects
-
-The live personal project I ship is [**SheetJP**](https://sheetjp.com) — look up an original Japanese auction sheet by chassis number and see the real grade, mileage, and damage map before you buy.
-
 I'm open to new opportunities and collaborations. Let's connect!
